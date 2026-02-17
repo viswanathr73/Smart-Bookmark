@@ -1,26 +1,26 @@
-# SmartBookmark
+# SmartBookmark 
 
 A real-time bookmark manager built with Next.js, Supabase, and Tailwind CSS.
 
-🔗 **Live URL:** https://your-app-name.vercel.app  
-📦 **GitHub:** https://github.com/your-username/smart-bookmark
+ **Live URL:** https://smartbookmarkapp.vercel.app  
+ **GitHub:** https://github.com/viswanathr73/Smart-Bookmark
 
 ---
 
 ## What is this?
 
-SmartBookmark lets you save, organize, and access your favorite links from anywhere. Every bookmark is private to your account and syncs in real-time across all your open tabs — no page refresh needed.
+SmartBookmark lets you save, organize, and access your favorite links from anywhere. Every bookmark is private to your account and syncs in real-time across all your open tabs no page refresh needed.
 
 ---
 
 ## Features
 
-- 🔒 Google OAuth — no email/password needed
-- 🔖 Add bookmarks with a title and URL instantly
-- ⚡ Real-time sync across tabs using Supabase Realtime
-- 🗑️ Delete bookmarks with a confirmation popup
-- 👤 Private bookmarks — users can only see their own
-- 🚀 Deployed on Vercel
+- Google OAuth : no email/password needed
+- Add bookmarks with a title and URL instantly
+- Real-time sync across tabs using Supabase Realtime
+- Delete bookmarks with a confirmation popup
+- Private bookmarks : users can only see their own
+- Deployed on Vercel
 
 ---
 

@@ -2,7 +2,7 @@
 
 A real-time bookmark manager built with Next.js, Supabase, and Tailwind CSS.
 
- **Live URL:** https://smartbookmarkapp.vercel.app  
+ **Live URL:** https://get-smart-bookmark.vercel.app/
  **GitHub:** https://github.com/viswanathr73/Smart-Bookmark
 
 ---
@@ -109,7 +109,7 @@ middleware.js             → Protects routes, refreshes session
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/your-username/smart-bookmark.git
+git clone https://github.com/viswanathr73/Smart-Bookmark
 cd smart-bookmark
 ```
 
